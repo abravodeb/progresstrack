@@ -1,0 +1,81 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependency directories
+vendor/
+
+# Build artifacts
+gametrack
+gametrack-*
+ptrack
+ptrack-*
+build/
+dist/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.vim/
+.netrwhist
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Local data directories (for testing)
+.gametrack/
+.progresstrack/
+data/
+*.db
+
+# Claude Code files
+.claude/
+.claude.md
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# Coverage
+coverage.txt
+coverage.html
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Backups
+*.backup
+*.backup.*
